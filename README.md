@@ -4,10 +4,6 @@
 
 for injecting AA(cheat engine shit) into processes
 
-* [GitHub](https://github.com/helpow11/astroin.py/) | [PyPI](https://pypi.org/project/astroin.py/) | [Documentation](https://helpow11.github.io/astroin.py/)
-* Created by [cooldude](nope) | GitHub [@helpow11](https://github.com/helpow11) | PyPI [@dontgotone](https://pypi.org/user/dontgotone/)
-* MIT License
-
 ## Features
 
 * TODO
